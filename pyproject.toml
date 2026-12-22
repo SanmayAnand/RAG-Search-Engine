@@ -6,4 +6,15 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "nltk==3.9.1",
+    "numpy>=2.5.5",
+    "sentence-transformers>=6.3.0",
+    "torch>=2.15.0",
 ]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
